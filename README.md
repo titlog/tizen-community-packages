@@ -48,7 +48,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **AmorecoFlix**<br>[Pablitorox](https://github.com/Pablitorox/AmorecoFlix) | Personal Netflix-style player for a USB drive plugged into the TV: posters, synopses, continue watching, next episode, skip intro, audio and subtitle choice. | `a5551e0` |
-| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.16.5` |
+| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.17.1` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
 | **Couchly**<br>[Anostraca](https://github.com/Anostraca/couchly) | Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). | `couchly-v1.1.1` |
@@ -75,8 +75,8 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
-| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `cc328ec` |
-| **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-23` |
+| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `03cdd73` |
+| **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-29` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.5.9` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
 | **Reiverr**<br>[aleksilassila](https://github.com/aleksilassila/reiverr) | A clean combined interface for Jellyfin, TMDB, Radarr and Sonarr, as well as a replacement to Overseerr. | `5923207` |
@@ -184,7 +184,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Nuvio**<br>[NuvioMedia](https://github.com/NuvioMedia/NuvioTVSmart) | TV-first streaming UI for Samsung Tizen. | `1.8.3` |
 | **Nuvio Native Legacy**<br>[iqui27](https://github.com/iqui27/nuvio-native-legacy) | Unofficial native C/SDL2 Nuvio client, fast on older TVs. | `v2.0.8` |
 | **OmegaTube**<br>[OmegaTube](https://github.com/IIyn/omegatube) | Ad-free YouTube client with SponsorBlock and a native 4K player (Tizen 6+). | `v1.8.0` |
-| **OsmTwich**<br>[OsmTwichPlayer](https://github.com/josepvarela/OsmTwichPlayer) | Twitch Player with 7TV, BTTV & FFZ emotes for Samsung Smart TVs with Tizen OS. | `v4.3.0` |
+| **OsmTwich**<br>[OsmTwichPlayer](https://github.com/josepvarela/OsmTwichPlayer) | Twitch Player with 7TV, BTTV & FFZ emotes for Samsung Smart TVs with Tizen OS. | `v4.5.0` |
 | **reel**<br>[exzos28](https://github.com/exzos28/reel) | Films and series streamed from torrents with a built-in engine, through a Torznab source the user adds; catalogue from TMDB and AniList, set up from a phone by QR code. | `v0.7.3` |
 | **Reelo**<br>[Reelo](https://github.com/ihovsky/Reelo) | TV client for the Reelo service: films and series with a remote-first interface, family profiles and library sync between devices (Russian UI). | `Mon, 28 Dec 2026 13:28:59 GMT` |
 | **SeanimeTV**<br>[ihiqhaim](https://github.com/ihiqhaim/SeanimeTV-Tizen) | Unofficial Seanime client for Samsung Tizen TVs with torrent streaming and AVPlay playback. | `4da9288` |
@@ -193,7 +193,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Stremio (Tizen 4)**<br>[Apps2Samsung](https://github.com/Apps2Samsung/tizen-community-packages) | Stremio media center packaged for Tizen 4.0 devices. | `latest` |
 | **Stremio Origin**<br>[stremio-origin](https://github.com/stremio-origin/tizen) | Native app for Stremio addons: your own Stremio account and addons, profiles, styled subtitles, seek previews and Live TV. | `v1.2.0` |
 | **StremioK**<br>[Kepler75](https://github.com/Kepler75/StremioK) | Stremio-addon streaming client for Samsung Tizen 2.4+ TVs: catalogs, sources and subtitles from your addons, Jellyfin/Emby/Plex, IPTV (M3U, Xtream, Stalker, TV guide), YouTube, USB and network folders (WebDAV, SMB, DLNA), Trakt and Stremio sync, Nuvio plugins, profiles, Home Assistant MQTT, 18 languages. | `v2.5.2` |
-| **Telegram Videos**<br>[titlog](https://github.com/titlog/telegram-tizen) | Plays the videos in your Telegram groups and channels on Samsung Tizen 6.0+ TVs: QR sign-in, several accounts, MP4 and MKV streamed while downloading, audio tracks and subtitles, search across chats. | `v1.4.4` |
+| **Telegram Videos**<br>[titlog](https://github.com/titlog/telegram-tizen) | Plays the videos in your Telegram groups and channels on Samsung Tizen 6.0+ TVs: QR sign-in, several accounts, MP4 and MKV streamed while downloading, audio tracks and subtitles, search across chats. | `v1.5.0` |
 | **Tizen5YouTube**<br>[wwns](https://github.com/wwns/Tizen5YouTube) | Tizen 5.0 fork of YouTube for Tizen with Polish and English UI localization, exit confirmation lifecycle fixes, and pre-filtered 1280x720 icons. | `v1.0.0` |
 | **TizenTube 2.4 Native**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-2.4-Native) | YouTube client with SponsorBlock for Samsung TVs running Tizen 2.4, with a custom remote-friendly interface and native hardware playback. | `v1.1.2` |
 | **TizenTube Old Tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-old-tizen) | Standalone YouTube with SponsorBlock for older Samsung TVs (Tizen 2.4 and 3.0). | `v2.6.0` |
@@ -208,7 +208,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **YouTube Dummy**<br>[no-cover](https://github.com/no-cover/youtube-dummy) | Lightweight wrapper around youtube.com/tv that injects the TizenTube userscript (ad-free, SponsorBlock), handles remote-control navigation and exits cleanly back to Smart Hub. | `1.0.0` |
 | **YouTube for Tizen**<br>[SushyDev](https://github.com/SushyDev/tizen-youtube) | Ad-free YouTube for Samsung TVs, running in Samsung's own Cobalt engine with SponsorBlock, DeArrow and preferred-quality settings. | `v1.6.0` |
 | **YouTube for Tizen (Andre Maiqui)**<br>[andremaiqui](https://github.com/andremaiqui/Tizen-YouTube-Andre-Maiqui) | Fork of SushyDev's YouTube for Tizen with login, proxy and stability fixes. | `v1.6.4` |
-| **YouTube Mod Rust**<br>[arifstia](https://github.com/arifstia/youtube-mod-rust) | Ad-free YouTube TV for Samsung Tizen 6.5+ TVs with SponsorBlock, ad blocking, an on-TV settings menu (quality, subtitles, speed, sleep timer) and a clean watch overlay, built as a Rust/WASM loader (Chromium 80+). | `v2.5.4` |
+| **YouTube Mod Rust**<br>[arifstia](https://github.com/arifstia/youtube-mod-rust) | Ad-free YouTube TV for Samsung Tizen 6.5+ TVs with SponsorBlock, ad blocking, an on-TV settings menu (quality, subtitles, speed, sleep timer) and a clean watch overlay, built as a Rust/WASM loader (Chromium 80+). | `v2.5.5` |
 
 </details>
 
@@ -235,7 +235,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Moonlight (No Gamemode)**<br>[MrPhaze62](https://github.com/MrPhaze62/moonlight-chrome-tizen-no-gamemode) | Open-source client for NVIDIA GameStream and Sunshine with gamemode disabled. | `samsung_wasm-21031261929` |
 | **Moonlight (Tizen 5.0)**<br>[WMP](https://github.com/WMP/moonlight-tizen50) | Native Moonlight client for NVIDIA GameStream, Sunshine and Wolf on Tizen 5.0 TVs, where the other Moonlight builds do not run: hardware H.264 and HEVC up to 4K, no root. | `v1.0` |
 | **Moonlight (ToypoodleGaming)**<br>[toypoodlegaming](https://github.com/toypoodlegaming/moonlight-chrome-tizen) | Moonlight NVIDIA GameStream / Sunshine client (ToypoodleGaming fork). | `samsung_wasm-21031332442` |
-| **Moonlight Enhanced (AC-3)**<br>[fidoboy](https://github.com/fidoboy/moonlight-tizen-ac3) | Open-source Moonlight client for Tizen OS with optional support for Dolby Digital and Dolby Digital Plus (stereo and 5.1) optical-audio and HDMI passthrough. | `v2.1.0` |
+| **Moonlight Enhanced (AC-3)**<br>[fidoboy](https://github.com/fidoboy/moonlight-tizen-ac3) | Open-source Moonlight client for Tizen OS with optional support for Dolby Digital and Dolby Digital Plus (stereo and 5.1) optical-audio and HDMI passthrough. | `v2.1.1` |
 | **Moonlight WebRTC**<br>[OpenstreamCo](https://github.com/OpenstreamCo/Monlight-Tizen-WebRtc-Client) | Game streaming from a Windows PC to Samsung Tizen 5.5+ TVs over WebRTC: up to 4K 120 FPS, HDR, HEVC, AV1, gamepad and rumble. | `v2.4.1` |
 | **Moonlight-Tizen**<br>[BrightCraft](https://github.com/brightcraft/moonlight-tizen) | Open-source client for NVIDIA GameStream and Sunshine Tizen OS 5.5 or higher. | `v2.0.0` |
 | **Oddword**<br>[rokas-c](https://github.com/rokas-c/oddword) | Local party game for 3 to 16 players: scan a QR code to join from your phone, get secret words, give clues, bluff and vote out the impostors. | `v1.4.7` |
@@ -311,7 +311,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Nhà Mình**<br>[meocong](https://github.com/meocong/prj-tv-samsung) | Apple TV-style home screen for Samsung Tizen TVs: your installed apps, a YouTube shelf, weather, a lunar calendar, news, an English word of the day read aloud, Bing wallpapers and a family photo screensaver. | `v1.4.0` |
 | **OmarchyTV**<br>[Marco Porro](https://github.com/piermark/omarchytv) | Omarchy-style home screen for the TV: your installed apps and inputs in a tiling layout, 32 themes with TV wallpapers, the Omarchy Pulse screensaver, an arcade and the Cinemarchy media hub. | `v2.26.0` |
 | **Overlay Clock**<br>[Pranay-a-1](https://github.com/Pranay-a-1/tizen-overlay-clock) | 24-hour clock with seconds that stays on top of other apps and HDMI inputs. | `v1.2.0` |
-| **Salah Launcher**<br>[abdok30303-coder](https://github.com/abdok30303-coder/apl-plus-musalla) | Arabic home screen launcher with prayer times, Quran radio and an offline Mushaf with tafsir. | `v8.9.374` |
+| **Salah Launcher**<br>[abdok30303-coder](https://github.com/abdok30303-coder/apl-plus-musalla) | Arabic home screen launcher with prayer times, Quran radio and an offline Mushaf with tafsir. | `v8.9.375` |
 | **Scream Clock**<br>[viktorbk](https://github.com/viktorbk/scream-clock) | Clock and weather set in Edvard Munch's The Scream in a gold frame: live time, current weather and a three-day forecast, automatic or chosen location, °C/°F, 12/24-hour. | `v1.4.0` |
 | **Settle**<br>[SherrySingh03](https://github.com/SherrySingh03/settle) | Calm home screen: an icon dock, rows of films and shows to watch tonight on the apps you have, Up next from Trakt, search and trailers. | `v1.1.1` |
 | **TV Clock**<br>[anandhuremanan](https://github.com/anandhuremanan/samsung-tizen-clock-app) | Simple clock and screen saver for Samsung Tizen 6.0+ TVs. | `1b9ad6f` |
@@ -329,7 +329,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **HyperTizen**<br>[reisxd](https://github.com/reisxd/HyperTizen) | Hyperion / HyperHDR ambient-light capturer for Samsung Tizen TV (native .tpk; requires TizenBrew for the UI). | `v1.0.0` |
 | **inet-speed-old-tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/inet-speed-old-tizen) | Internet diagnostics for Samsung Tizen 2.4+ TVs: response times of popular sites and download speed from Cloudflare, Fastly and HOSTKEY test CDNs, plus TV model, firmware and network info. | `v1.2.0` |
 | **iperf3 TV**<br>[DmitryMaksakov](https://github.com/DmitryMaksakov/samsung-tv-iperf3) | Measures your Samsung TV's network throughput to an iperf3 server, upload or download. | `d20ac9f` |
-| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.19` |
+| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.20` |
 | **Overscan for Hue**<br>[burkben](https://github.com/burkben/Overscan) | Syncs Philips Hue lights with the TV picture. | `v1.2.11` |
 | **Rainbow Music Led**<br>[zippo-2024](https://github.com/zippo-2024/rml-tizen-release) | Ambient light for Samsung TVs (2020+) with Skydimond-WiFi controllers: reads the TV picture (video plane, PPI under DRM) and drives the strip; effects, several controllers, remote-friendly launcher. | `0.1.2` |
 | **Samsung Tizen Local Agent**<br>[molhamalnasr](https://github.com/molhamalnasr/samsung-tizen-local) | 100% local companion background service for Home Assistant providing instant foreground app telemetry, app launch/kill RPC, and 60s on-TV Pair Mode. | `v0.6.1` |
@@ -344,7 +344,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Torr Streaming**<br>[no-cover](https://github.com/no-cover/torr-streaming) | Runs TorrServer as a background service on the TV itself, so local web apps can stream torrents directly without a separate box. | `1.0.0` |
 | **TV-Lock**<br>[KirshSaft](https://github.com/KirshSaft/TV-Lock) | Offline 4-digit PIN parental lock for Samsung Tizen TVs: lock individual apps, Live TV, HDMI inputs, or all apps using Samsung's native 123 number bar. | `v1.5.0` |
 | **TV-Store**<br>[Apps2Samsung](https://github.com/Apps2Samsung/TV-Store) | The Apps2Samsung catalog on the TV itself: browse with the remote and install apps natively through the set's own developer connection, with no PC or phone in the loop after a one-time arming from the Apps2Samsung 3.0 (or newer) toolbox. | `v0.3.62` |
-| **Vetro**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. | `930a54b` |
+| **Vetro**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. | `e349565` |
 | **Vetro Root Companion**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Root agent (org.vetro.physmap) for Vetro on 1722/1740 firmware where the SDB root route is closed. | `v0.7.9` |
 
 </details>
