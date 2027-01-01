@@ -48,7 +48,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **AmorecoFlix**<br>[Pablitorox](https://github.com/Pablitorox/AmorecoFlix) | Personal Netflix-style player for a USB drive plugged into the TV: posters, synopses, continue watching, next episode, skip intro, audio and subtitle choice. | `a5551e0` |
-| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.27.1` |
+| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.28.1` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
 | **Couchly**<br>[Anostraca](https://github.com/Anostraca/couchly) | Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). | `couchly-v1.1.3` |
@@ -75,7 +75,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
-| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `8ec39fd` |
+| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `db6b2c7` |
 | **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-30` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.7.0` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
@@ -126,7 +126,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **KM TV**<br>[KM TV](https://github.com/Ahmed-Makled/km-tv) | Free IPTV player for your own M3U playlists, Xtream accounts, Stalker portals and Jellyfin: live TV with a guide, movies and series, subtitles and audio menus, Arabic and English, add a playlist from your phone by QR code. | `v1.0.328` |
 | **LumierTV Player**<br>[LumierTV](https://github.com/lumiertv/lumiertv-tizen) | IPTV player for your own M3U and Xtream playlists, with TV guide, catch-up, movies, series and subtitles | `v1.0.6` |
 | **Lumio IPTV**<br>[smjmusavi](https://github.com/smjmusavi/Lumio-IPTV) | IPTV player for Samsung TVs from 2016 on (Tizen 2.4 and newer): live TV in list, grid and card views, programme guides, movies and series from your own playlists | `v3.1.0` |
-| **Lumora**<br>[mejri02](https://github.com/mejri02/Lumora-TV_iptv_tizen) | Modern IPTV player for Samsung Tizen TVs with Xtream Codes, Stalker portal and M3U support. | `v5.2.9` |
+| **Lumora**<br>[mejri02](https://github.com/mejri02/Lumora-TV_iptv_tizen) | Modern IPTV player for Samsung Tizen TVs with Xtream Codes, Stalker portal and M3U support. | `v5.2.10` |
 | **MaccaTv**<br>[mosabrymo88-oss](https://github.com/mosabrymo88-oss/macca-tv) | Arabic-first player for Samsung Tizen TVs: sign in with your own server details for live channels, movies and series, with resume playback and a Quran section. | `v1.4.1` |
 | **MAKKA IPTV**<br>[alibasha1212](https://github.com/alibasha1212/moka1212) | Xtream IPTV player in Arabic and English: live TV, movies and series from your own subscription, added on the TV or from your phone by QR code, plus Quran recitations. | `v4.0.0` |
 | **Makka IPTV Pro**<br>[alibasha1212](https://github.com/alibasha1212/makka-iptv-pro-tizen) | Arabic Xtream IPTV player for Samsung Tizen TVs: live TV, movies, series and Quran recitations from 40 reciters with verse-synced highlighting, search, day and night themes, and subscription editing on the TV. | `v1.0.0` |
@@ -165,7 +165,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **AIOStreams**<br>[Viren070](https://github.com/Viren070/AIOStreams) | Tizen build of AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources. | `smart-tv-v0.17.2` |
 | **AIOStreams (Native)**<br>[Viren070](https://github.com/Viren070/AIOStreams) | Official native AIOStreams client for Samsung TVs running Tizen 4.0 or later (2018+). | `Thu, 31 Dec 2026 20:20:36 GMT` |
 | **AIOStreams (thomasrtg)**<br>[thomasrtg](https://github.com/thomasrtg/AIOStreams) | Tizen 6 build of AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources. | `tizen6-v0.7.0-beta.1` |
-| **AniUltimatium Lite**<br>[AdvaithAvinash](https://github.com/AdvaithAvinash/AniUltimatium) | Player for your own Stremio add-ons, debrid account, IPTV playlist and direct streams; nothing built in. | `stable-v1.38` |
+| **AniUltimatium Lite**<br>[AdvaithAvinash](https://github.com/AdvaithAvinash/AniUltimatium) | Player for your own Stremio add-ons, debrid account, IPTV playlist and direct streams; nothing built in. | `stable-v1.40` |
 | **Apex TV**<br>[Pajuodelis](https://github.com/Pajuodelis/apex-tv) | Independent F1 TV client for Samsung Tizen 6.0+. | `v0.5.14` |
 | **Bili TV**<br>[LeiYi1196](https://github.com/LeiYi1196/bili-tv-tizen) | Lightweight unofficial bilibili client for Samsung TVs, driven by the remote: recommended, popular, live and history feeds, search, danmaku, video comments, multi-part videos, selectable quality, watch-progress sync and optional QR sign-in. | `v0.5.3` |
 | **bilibili**<br>[titlog](https://github.com/titlog/bilibili-tizen) | Unofficial bilibili client for Samsung TVs, driven entirely by the remote: QR sign-in with multiple accounts, continue-watching row, danmaku, search, live, up to 1080p H.265 (4K with premium). | `v1.6.12` |
